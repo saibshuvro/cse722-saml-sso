@@ -25,6 +25,8 @@ binding=127.0.0.1:8443
 if [[ $role == sp ]]; then
     binding="${CSE722_SP_BIND_ADDRESS:-172.16.217.1}:443"
     mounts+=(--mount "type=bind,src=$project_root/app,dst=/srv/cse722/app,readonly")
+else
+    mounts+=(--mount "type=bind,src=$runtime_dir/users.json,dst=/run/cse722/users.json,readonly")
 fi
 
 if [[ $mode == --check ]]; then
