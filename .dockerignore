@@ -1,0 +1,9 @@
+# Only send files copied into the shared image.
+**
+!Dockerfile
+!deploy/
+!deploy/apache/
+!deploy/apache/common.conf
+!deploy/apache/ports.conf
+!deploy/simplesamlphp/
+!deploy/simplesamlphp/common.php
