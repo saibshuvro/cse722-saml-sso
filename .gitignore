@@ -1,0 +1,20 @@
+# Local runtime files and credentials
+/.local/
+/.aws/
+.env
+.env.*
+!.env.example
+
+# Private keys and key bundles
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Raw packet captures, browser traces, and TLS session keys
+*.pcap
+*.pcapng
+*.har
+saml-trace*.json
+sslkeylog*
+sslkeys.log
