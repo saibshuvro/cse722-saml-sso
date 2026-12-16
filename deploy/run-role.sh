@@ -3,8 +3,8 @@ set -euo pipefail
 
 role=${1:-}
 mode=${2:-}
-if [[ ( $role != idp && $role != sp ) || ( -n $mode && $mode != --check ) || $# -gt 2 ]]; then
-    printf 'Usage: bash deploy/run-role.sh {idp|sp} [--check]\n' >&2
+if [[ ( $role != idp && $role != sp ) || ( -n $mode && $mode != --check && $mode != --detach ) || $# -gt 2 ]]; then
+    printf 'Usage: bash deploy/run-role.sh {idp|sp} [--check|--detach]\n' >&2
     exit 2
 fi
 
@@ -31,4 +31,8 @@ if [[ $mode == --check ]]; then
     exec docker run --rm "${mounts[@]}" "$image" apache2ctl configtest
 fi
 
-exec docker run --rm --name "cse722-$role" --publish "$binding:443" "${mounts[@]}" "$image"
+options=()
+if [[ $mode == --detach ]]; then
+    options+=(--detach)
+fi
+exec docker run --rm "${options[@]}" --name "cse722-$role" --publish "$binding:443" "${mounts[@]}" "$image"
