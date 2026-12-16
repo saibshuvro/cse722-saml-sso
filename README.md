@@ -139,3 +139,11 @@ Restart each role after importing its peer. The public XML files under `metadata
 In Kali Firefox, open the [SP authentication test page](https://sp.example.com/simplesaml/module.php/admin/test/project-sp). Enter the SP administrator password from Ubuntu's `.local/sp/admin-password`, then sign in at the Kali IdP as either test user using its password from Kali's `.local/idp/users.json`. The SP test page should show the matching `uid` and `mail` values. [SimpleSAMLphp SP test guide](https://simplesamlphp.org/docs/2.5/simplesamlphp-sp.html#test-the-sp)
 
 Phase 4 was verified in two independent Kali Firefox sessions. The SP sent each login to the Kali IdP and accepted the returned SAML Response at its POST ACS. The test page displayed `student-one` with `student-one@example.test` and `student-two` with `student-two@example.test`.
+
+## Demo the protected services
+
+1. In a fresh Kali Firefox session, open [Service A](https://sp.example.com/service1) and sign in at the Kali IdP with a test account. Firefox returns to Service A and shows the username, email, and IdP entity ID.
+2. Click **Service B** in the same window. The active tab and URL change while the displayed identity stays the same.
+3. Close the private session and start a new one. Open [Service B](https://sp.example.com/service2) directly and sign in with the other test account. Firefox returns to Service B with that user's attributes.
+
+Both routes use the `project-sp` session. In the verified Service A → Service B run, the SP logged one POST to the SAML ACS during login and served Service B directly with HTTP `200`.
