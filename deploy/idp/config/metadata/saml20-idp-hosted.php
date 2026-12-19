@@ -11,3 +11,8 @@ $metadata['https://idp.example.com'] = [
     'saml20.sign.response' => true,
     'saml20.sign.assertion' => true,
 ];
+
+if (getenv('CSE722_SAML_PROFILE') === 'v2') {
+    $metadata['https://idp.example.com']['validate.authnrequest'] = true;
+    $metadata['https://idp.example.com']['assertion.encryption'] = true;
+}

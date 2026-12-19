@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<md:EntityDescriptor xmlns:md="urn:oasis:names:tc:SAML:2.0:metadata" xmlns:idpdisc="urn:oasis:names:tc:SAML:profiles:SSO:idp-discovery-protocol" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" entityID="https://sp.example.com">
+  <md:SPSSODescriptor protocolSupportEnumeration="urn:oasis:names:tc:SAML:2.0:protocol" AuthnRequestsSigned="true" WantAssertionsSigned="true">
+    <md:Extensions>
+      <idpdisc:DiscoveryResponse xmlns:idpdisc="urn:oasis:names:tc:SAML:profiles:SSO:idp-discovery-protocol" Binding="urn:oasis:names:tc:SAML:profiles:SSO:idp-discovery-protocol" Location="https://sp.example.com/simplesaml/module.php/saml/sp/discoResponse/project-sp" index="0"/>
+    </md:Extensions>
+    <md:KeyDescriptor use="signing">
+      <ds:KeyInfo xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+        <ds:X509Data>
+          <ds:X509Certificate>MIIEKjCCApKgAwIBAgIUN8aXOaQNHd6wZD7OxQXRah0bDukwDQYJKoZIhvcNAQELBQAwHjEcMBoGA1UEAwwTc3AuZXhhbXBsZS5jb20gU0FNTDAeFw0yNjEyMTYxNzExMzRaFw0yNzEyMTYxNzExMzRaMB4xHDAaBgNVBAMME3NwLmV4YW1wbGUuY29tIFNBTUwwggGiMA0GCSqGSIb3DQEBAQUAA4IBjwAwggGKAoIBgQCgeP6wEg9Pmdgs2HAETkZdccMTODNJnlHSr9gzkbyKrzjkKV5uQ5IH+4tzDGd+yhiqexKVjfdzCdz6tWofN2WApuURn1aAIjbJpBAVBzL8QkCbdsdb+/6rUwkzwkEDWBbNUb7Ha781S0nVwCT90B7R4nnUrlEv1Zvnf1sovTPzcwgjB6UORQhlP4YCOIxWz1VTjr8TvlwYMgbkQrpWfyQq0EH0MEXZCnEPicFTq8hS1B9G6xpqPwkNY6F6/rnqEq6C9dbIChHCvxmuhh/RezetPCBGsHIgWN91OL3W1p5r3aPPc3aEPe1oaJ+GnGlX96b2QBQ/HEIa+fE+Z8PMh/Plf9dV0nxjgL7uJCrBJuuwAmCJLX2/szdDZgGPLdX9TkKEAXaKeHSdaVmf+Zad/nrd8b5DxjtidasV/TNc/8R2hsaAuGexQ7pO95rM4QOmLdco4ceHnvcWTZMzJPJ9XinrVtc9OF5Yq+iQstJ24TJlY3c8cpi67s3NiQh0Tf9A6CcCAwEAAaNgMF4wHQYDVR0OBBYEFHIRbWt41ATTvMqsXX2EA5pCATnrMB8GA1UdIwQYMBaAFHIRbWt41ATTvMqsXX2EA5pCATnrMAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgWgMA0GCSqGSIb3DQEBCwUAA4IBgQAqFvw4cD2qvj/920WoOwieXZLqd1OsN9pPC+MKxaG4wHhYOOfqu/1DsyN3jILL46FIM646owZuv0jcOIiwSeip403yn2c1UWITKanHwkgy/SWKuiTV5O/ix8D/kaz82MPxGuy2u1sMpje/FEII6rrRj8Wtg+SqevJ11SIRXLgJGZIBnwg0c/k27MCjG4NeiwSPcNfBloWIVkxuk7l8XsyP1tDEGFdSpDW6Hur7QnHucMeCM3zpCj+BYXbeSNlbMh60qFjgaFhMtv5k1qcwxr+Z2wXgMP9P0dl3PqO/VPRA89mvCWagXEJaRvWGXLT95ZqrsVXk/9WdZWWS+cyHJR3559eaMoiw16BhdYqB1a2oE8SbxrJbL0GdOifDXr4fI0YYKAvTp8Sm6DuyRtmo2YvhJ6zkSVqWPtpksLx094PHjGJYc/+UN91OL/FFrKiNxHTi6CVxvaQYr9z9pILy22C69PHlxV/snrpBviby37cIGY5YH3s60m9FsMrOVv3Q7tE=</ds:X509Certificate>
+        </ds:X509Data>
+      </ds:KeyInfo>
+    </md:KeyDescriptor>
+    <md:KeyDescriptor use="encryption">
+      <ds:KeyInfo xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+        <ds:X509Data>
+          <ds:X509Certificate>MIIEKjCCApKgAwIBAgIUN8aXOaQNHd6wZD7OxQXRah0bDukwDQYJKoZIhvcNAQELBQAwHjEcMBoGA1UEAwwTc3AuZXhhbXBsZS5jb20gU0FNTDAeFw0yNjEyMTYxNzExMzRaFw0yNzEyMTYxNzExMzRaMB4xHDAaBgNVBAMME3NwLmV4YW1wbGUuY29tIFNBTUwwggGiMA0GCSqGSIb3DQEBAQUAA4IBjwAwggGKAoIBgQCgeP6wEg9Pmdgs2HAETkZdccMTODNJnlHSr9gzkbyKrzjkKV5uQ5IH+4tzDGd+yhiqexKVjfdzCdz6tWofN2WApuURn1aAIjbJpBAVBzL8QkCbdsdb+/6rUwkzwkEDWBbNUb7Ha781S0nVwCT90B7R4nnUrlEv1Zvnf1sovTPzcwgjB6UORQhlP4YCOIxWz1VTjr8TvlwYMgbkQrpWfyQq0EH0MEXZCnEPicFTq8hS1B9G6xpqPwkNY6F6/rnqEq6C9dbIChHCvxmuhh/RezetPCBGsHIgWN91OL3W1p5r3aPPc3aEPe1oaJ+GnGlX96b2QBQ/HEIa+fE+Z8PMh/Plf9dV0nxjgL7uJCrBJuuwAmCJLX2/szdDZgGPLdX9TkKEAXaKeHSdaVmf+Zad/nrd8b5DxjtidasV/TNc/8R2hsaAuGexQ7pO95rM4QOmLdco4ceHnvcWTZMzJPJ9XinrVtc9OF5Yq+iQstJ24TJlY3c8cpi67s3NiQh0Tf9A6CcCAwEAAaNgMF4wHQYDVR0OBBYEFHIRbWt41ATTvMqsXX2EA5pCATnrMB8GA1UdIwQYMBaAFHIRbWt41ATTvMqsXX2EA5pCATnrMAwGA1UdEwEB/wQCMAAwDgYDVR0PAQH/BAQDAgWgMA0GCSqGSIb3DQEBCwUAA4IBgQAqFvw4cD2qvj/920WoOwieXZLqd1OsN9pPC+MKxaG4wHhYOOfqu/1DsyN3jILL46FIM646owZuv0jcOIiwSeip403yn2c1UWITKanHwkgy/SWKuiTV5O/ix8D/kaz82MPxGuy2u1sMpje/FEII6rrRj8Wtg+SqevJ11SIRXLgJGZIBnwg0c/k27MCjG4NeiwSPcNfBloWIVkxuk7l8XsyP1tDEGFdSpDW6Hur7QnHucMeCM3zpCj+BYXbeSNlbMh60qFjgaFhMtv5k1qcwxr+Z2wXgMP9P0dl3PqO/VPRA89mvCWagXEJaRvWGXLT95ZqrsVXk/9WdZWWS+cyHJR3559eaMoiw16BhdYqB1a2oE8SbxrJbL0GdOifDXr4fI0YYKAvTp8Sm6DuyRtmo2YvhJ6zkSVqWPtpksLx094PHjGJYc/+UN91OL/FFrKiNxHTi6CVxvaQYr9z9pILy22C69PHlxV/snrpBviby37cIGY5YH3s60m9FsMrOVv3Q7tE=</ds:X509Certificate>
+        </ds:X509Data>
+      </ds:KeyInfo>
+    </md:KeyDescriptor>
+    <md:SingleLogoutService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect" Location="https://sp.example.com/simplesaml/module.php/saml/sp/saml2-logout.php/project-sp"/>
+    <md:AssertionConsumerService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST" Location="https://sp.example.com/simplesaml/module.php/saml/sp/saml2-acs.php/project-sp" index="0"/>
+  </md:SPSSODescriptor>
+</md:EntityDescriptor>

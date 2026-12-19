@@ -18,3 +18,8 @@ $config = [
         'enable_unsolicited' => false,
     ],
 ];
+
+if (getenv('CSE722_SAML_PROFILE') === 'v2') {
+    $config['project-sp']['sign.authnrequest'] = true;
+    $config['project-sp']['assertion.encryption'] = true;
+}
